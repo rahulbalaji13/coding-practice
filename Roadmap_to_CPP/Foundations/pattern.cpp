@@ -414,3 +414,300 @@ int main()
     return 0;
 }
 }
+
+
+
+
+
+
+/**
+
+Assuming **`n = 5`**, here are the expected output patterns for each option.
+
+### 1. Rectangle Pattern
+
+```text
+* * * * *
+* * * * *
+* * * * *
+* * * * *
+* * * * *
+```
+
+---
+
+### 2. Right Angled Triangle Pattern
+
+```text
+*
+* *
+* * *
+* * * *
+* * * * *
+```
+
+---
+
+### 3. Right Angled Number Pattern
+
+```text
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
+```
+
+---
+
+### 4. Right Angled Number Pyramid II Pattern
+
+```text
+1
+2 2
+3 3 3
+4 4 4 4
+5 5 5 5 5
+```
+
+---
+
+### 5. Inverted Right Angled Triangle
+
+```text
+* * * * *
+* * * *
+* * *
+* *
+*
+```
+
+---
+
+### 6. Inverted Number Right Pyramid
+
+```text
+1 2 3 4 5
+1 2 3 4
+1 2 3
+1 2
+1
+```
+
+---
+
+### 7. Star Pyramid
+
+```text
+    *
+   ***
+  *****
+ *******
+*********
+```
+
+---
+
+### 8. Inverted Star Pyramid
+
+```text
+*********
+ *******
+  *****
+   ***
+    *
+```
+
+---
+
+### 9. Diamond Star Pattern
+
+```text
+    *
+   ***
+  *****
+ *******
+*********
+*********
+ *******
+  *****
+   ***
+    *
+```
+
+---
+
+### 10. Half Diamond Star Pattern
+
+```text
+*
+* *
+* * *
+* * * *
+* * * * *
+* * * * *
+* * * *
+* * *
+* *
+*
+```
+
+---
+
+### 11. Binary Number Triangle Pattern
+
+```text
+1
+01
+101
+0101
+10101
+```
+
+---
+
+### 12. Number Crown Pattern
+
+```text
+1        1
+12      21
+123    321
+1234  4321
+1234554321
+```
+
+---
+
+### 13. Increasing Number Triangle
+
+```text
+1
+2 3
+4 5 6
+7 8 9 10
+11 12 13 14 15
+```
+
+---
+
+### 14. Increasing Letter Triangle
+
+```text
+A
+AB
+ABC
+ABCD
+ABCDE
+```
+
+---
+
+### 15. Reverse Letter Triangle
+
+```text
+ABCDE
+ABCD
+ABC
+AB
+A
+```
+
+---
+
+### 16. Alpha Ramp Pattern
+
+```text
+A
+BB
+CCC
+DDDD
+EEEEE
+```
+
+---
+
+### 17. Alpha Hill Pattern
+
+```text
+    A
+   ABA
+  ABCBA
+ ABCDCBA
+ABCDEDCBA
+```
+
+---
+
+### 18. Alpha Triangle Pattern
+
+```text
+E
+D E
+C D E
+B C D E
+A B C D E
+```
+
+---
+
+### 19. Symmetric Void Pattern
+
+```text
+*****     *****
+****       ****
+***         ***
+**           **
+*             *
+**           **
+***         ***
+****       ****
+*****     *****
+```
+
+---
+
+### 20. Symmetric Butterfly Pattern
+
+```text
+*         *
+**       **
+***     ***
+****   ****
+***********
+****   ****
+***     ***
+**       **
+*         *
+```
+
+---
+
+### 21. Hollow Rectangle Pattern
+
+```text
+*****
+*   *
+*   *
+*   *
+*****
+```
+
+---
+
+### 22. Concentric Number Pattern
+
+```text
+5 5 5 5 5 5 5 5 5
+5 4 4 4 4 4 4 4 5
+5 4 3 3 3 3 3 4 5
+5 4 3 2 2 2 3 4 5
+5 4 3 2 1 2 3 4 5
+5 4 3 2 2 2 3 4 5
+5 4 3 3 3 3 3 4 5
+5 4 4 4 4 4 4 4 5
+5 5 5 5 5 5 5 5 5
+```
+
+These are the standard outputs for **`n = 5`**, matching the patterns implemented in your program.
+
+**/
