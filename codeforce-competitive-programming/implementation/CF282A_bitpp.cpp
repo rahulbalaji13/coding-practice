@@ -1,3 +1,7 @@
+// A. Bit++
+// https://codeforces.com/problemset/problem/282/A
+// Date: 2026-12-12
+
 #include <iostream>
 #include <string>
 
